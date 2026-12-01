@@ -12,9 +12,8 @@ export interface Article {
 export const articles: Article[] = [
   {
     title: "Kubeadm: Everything you need to know to create a Kubernetes cluster for CKA exam",
-    // TODO: add the LinkedIn URL and publish date once the article is live.
-    url: "",
-    date: "",
+    url: "https://www.linkedin.com/pulse/kubeadm-everything-you-need-know-create-kubernetes-cluster-tuladhar-4wdwc",
+    date: "December 1, 2026",
     thumbnail: "/images/articles/kubeadm-create-kubernetes-cluster.jpg",
   },
   {
