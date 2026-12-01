@@ -11,6 +11,13 @@ export interface Article {
 // Newest first.
 export const articles: Article[] = [
   {
+    title: "Kubeadm: Everything you need to know to create Kubernetes cluster for CKA exam",
+    // TODO: add the LinkedIn URL and publish date once the article is live.
+    url: "",
+    date: "",
+    thumbnail: "/images/articles/kubeadm-create-kubernetes-cluster.jpg",
+  },
+  {
     title: "Mini CKA mock exams: bite-sized practice on real clusters",
     url: "https://www.linkedin.com/posts/ptuladhar3_kubernetes-cka-devops-activity-7486315857342734336-ADPs",
     date: "July 24, 2026",
