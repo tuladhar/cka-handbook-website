@@ -11,7 +11,7 @@ export interface Article {
 // Newest first.
 export const articles: Article[] = [
   {
-    title: "Kubeadm: Everything you need to know to create Kubernetes cluster for CKA exam",
+    title: "Kubeadm: Everything you need to know to create a Kubernetes cluster for CKA exam",
     // TODO: add the LinkedIn URL and publish date once the article is live.
     url: "",
     date: "",
