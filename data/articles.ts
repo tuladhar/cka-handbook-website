@@ -11,9 +11,9 @@ export interface Article {
 // Newest first.
 export const articles: Article[] = [
   {
-    title: "Kubeadm upgrade: Everything you need to know to upgrade a Kubernetes cluster and back up etcd for CKA exam",
-    url: "",
-    date: "",
+    title: "Everything you need to know about Kubernetes clusters lifecycle for CKA exam",
+    url: "https://www.linkedin.com/pulse/everything-you-need-know-kubernetes-clusters-cka-exam-puru-tuladhar-dpeuc",
+    date: "December 3, 2026",
     thumbnail: "/images/articles/kubeadm-upgrade-cluster-etcd.jpg",
   },
   {
